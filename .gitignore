@@ -1,0 +1,27 @@
+# Secrets and local config (contains tokens)
+.cursor/mcp.json
+
+# Dependencies
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Lab C - Go third-party licenses (large)
+Lab C/GitHub MCP Server/third-party/
+
+# Misc
+*.log
+.qodo
